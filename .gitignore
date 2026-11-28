@@ -1,0 +1,14 @@
+/target/
+/Cargo.lock
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+rust-project.json
+.env
+.env.*
+!.env.example
+*.log
