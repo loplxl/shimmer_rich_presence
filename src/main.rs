@@ -20,8 +20,21 @@ fn sleep(secs: u64) {
 	thread::sleep(Duration::from_secs(secs))
 }
 
+#[cfg(target_os = "windows")]
+fn hide_console() {
+    const SW_HIDE: i32 = 0;
+    unsafe {
+        let hwnd = winapi::um::wincon::GetConsoleWindow();
+
+        if !hwnd.is_null() {
+            winapi::um::winuser::ShowWindow(hwnd, SW_HIDE);
+        }
+    }
+}
 
 fn main() {
+    #[cfg(target_os = "windows")]
+    hide_console();
     let (rp_state, rp_details, rp_button) = get_config();
 
     loop {
