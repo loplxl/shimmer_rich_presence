@@ -12,3 +12,5 @@ rust-project.json
 .env.*
 !.env.example
 *.log
+claudeified/target/
+claudeified/Cargo.lock
