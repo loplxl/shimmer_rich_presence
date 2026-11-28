@@ -11,3 +11,6 @@ given that this program is likely to not be updated again, we thought it would b
 
 
 this allows us to make assumptions in the context of shimmer and save as much resources as possible
+
+
+the main part of the software is fully human written and was used in shimmer software 1.7.1.1, but to make this software as not intrusive as possible, this was the best course of action
